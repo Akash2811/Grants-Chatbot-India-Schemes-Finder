@@ -1,0 +1,16 @@
+streamlit>=1.36
+requests>=2.31
+beautifulsoup4>=4.12
+sentence-transformers>=2.7
+faiss-cpu>=1.7.4; platform_system != 'Windows'
+scikit-learn>=1.4
+google-generativeai>=0.8.5
+numpy>=1.26
+pandas>=2.1
+python-dotenv>=1.0
+joblib>=1.3
+
+# (Optional pins to avoid PyTorch/Transformers edge cases)
+# torch==2.3.1
+# transformers==4.41.2
+# safetensors>=0.4.3
