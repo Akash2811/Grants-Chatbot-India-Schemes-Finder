@@ -232,3 +232,4 @@ streamlit run app.py
 - Sidebar has a **Force-build DEMO index to disk** button (writes index to `./data/index`) so you can click **Load existing index** later.
 - File watcher disabled to avoid PyTorch `torch.classes` warnings.
 - Model defaults to `gemini-1.5-flash` (free tier friendly). -->
+# Grants-Chatbot-India-Schemes-Finder
